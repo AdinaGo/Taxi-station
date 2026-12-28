@@ -1,0 +1,331 @@
+/* עיצוב כללי של הדף */
+.dashboard-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  padding: 30px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  color: #1a1a1a;
+}
+
+/* סרגל כותרת עליון */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 20px 40px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.main-header h1 {
+  margin: 0;
+  fontSize: 24px;
+  font-weight: bold;
+}
+
+/* תגיות צהובות וירוקות */
+.badge-yellow {
+  background-color: #fbc531;
+  color: #1a1a1a;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.badge-green {
+  background-color: #4cd137;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.badge-red {
+  background-color: #e84118;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* תפריט כפתורים עליון */
+.menu-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.menu-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 12px;
+  border: 2px solid #1a1a1a;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  color: #1a1a1a;
+}
+
+.menu-button.active {
+  background-color: #1a1a1a;
+  color: #fbc531;
+}
+
+/* טפסים ותשומות (Inputs) */
+.form-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 25px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.form-input {
+  padding: 10px 15px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 200px;
+  background-color: #fff;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%231a1a1a' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 12px center;
+  padding-left: 32px;
+}
+
+.btn-action {
+  background-color: #fbc531;
+  color: #1a1a1a;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-action:hover {
+  background-color: #f1b922;
+}
+
+/* גריד וכרטיסיות (Cards) */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.driver-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #e1e1e1;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.driver-card.trip-card {
+  border-right: 6px solid #fbc531;
+}
+
+.card-header {
+  border-bottom: 2px solid #fbc531;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h3 {
+  margin: 0;
+}
+
+/* כפתורים בתוך כרטיסיות */
+.btn-status {
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #1a1a1a;
+  color: #fbc531;
+  transition: opacity 0.2s;
+}
+
+.btn-status.available {
+  background-color: #fbc531;
+  color: #2f3640;
+}
+
+.btn-card-action {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.trip-executor-box {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+}
+
+/* כפתור סיום נסיעה */
+.btn-complete-trip {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #fbc531;
+  color: #1a1a1a;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-complete-trip:hover {
+  background-color: #f1b922;
+}
+
+/* חלון קופץ (Modal) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  direction: rtl;
+}
+
+.modal-trip-item {
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: #fafafa;
+}
+
+/* FAB — כפתור פעולות צף */
+.fab-main {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #1a1a1a;
+  color: #fbc531;
+  font-size: 28px;
+  font-weight: 300;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.fab-main.fab-open {
+  background-color: #fbc531;
+  color: #1a1a1a;
+}
+
+.fab-option {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #1a1a1a;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fab-option:hover {
+  background-color: #1a1a1a;
+  transform: scale(1.1);
+}
+
+/* שדה קלט במודאל */
+.modal-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a1a1a;
+  box-sizing: border-box;
+  background-color: #fff;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* כרטיסיות סטטיסטיקה */
+.stat-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1a1a1a;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+}
